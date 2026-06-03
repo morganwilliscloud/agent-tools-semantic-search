@@ -1,0 +1,11 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv
+.DS_Store
+
+# Gateway config contains account-specific IDs (use config.json.example as template)
+demos/demo_4_gateway/config.json

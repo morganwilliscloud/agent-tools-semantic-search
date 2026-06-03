@@ -1,0 +1,19 @@
+[project]
+name = "agentic-tool-design-demos"
+version = "1.0.0"
+description = "Building Better Tools for AI Agents — demo code from a 2026 conference talk"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "strands-agents",
+    "strands-agents-tools",
+    "fastapi",
+    "uvicorn",
+    "httpx",
+    "boto3",
+    "mcp[cli]",
+    "rich",
+    "pytest",
+    "pytest-asyncio",
+    "mcp-proxy-for-aws>=1.1.6",
+]
